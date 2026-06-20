@@ -1,0 +1,2 @@
+# Serve index.html for the root; return a friendly 404 for missing paths.
+/*    /index.html   200

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <meta name="description" content="A personal about-me site." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👋</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__brand" href="#top">YN</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__theme" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__avatar" aria-hidden="true">YN</div>
+      <h1 class="hero__name">Your Name</h1>
+      <p class="hero__tagline">Builder of things on the web · Lifelong learner</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#contact">Get in touch</a>
+        <a class="btn btn--ghost" href="#projects">See my work</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2 class="section__title">About</h2>
+      <p class="section__lead">
+        Hi! I'm a passionate creator who loves turning ideas into real, useful
+        things. I enjoy clean design, solving hard problems, and learning
+        something new every day. When I'm not at the keyboard you'll find me
+        reading, exploring the outdoors, or sketching out my next idea.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section__title">Skills</h2>
+      <ul class="skills">
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>Design</li>
+        <li>Writing</li>
+        <li>Problem Solving</li>
+        <li>Collaboration</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="section__title">Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Project One</h3>
+          <p class="card__body">A short description of something you built and why it matters.</p>
+          <a class="card__link" href="#" rel="noopener">View →</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Project Two</h3>
+          <p class="card__body">Another highlight — what it does and the impact it had.</p>
+          <a class="card__link" href="#" rel="noopener">View →</a>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Project Three</h3>
+          <p class="card__body">One more thing you're proud of. Swap in your real work here.</p>
+          <a class="card__link" href="#" rel="noopener">View →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--contact">
+      <h2 class="section__title">Get in touch</h2>
+      <p class="section__lead">Want to work together or just say hi? Reach out.</p>
+      <div class="social">
+        <a class="social__link" href="mailto:you@example.com">Email</a>
+        <a class="social__link" href="https://github.com/" rel="noopener" target="_blank">GitHub</a>
+        <a class="social__link" href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. Built with ♥ and deployed on Netlify.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
